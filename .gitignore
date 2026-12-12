@@ -1,0 +1,7 @@
+/bin/
+/hrs
+*.exe
+*.test
+*.out
+.idea/
+.vscode/

@@ -1,0 +1,29 @@
+linters:
+  enable:
+    - errcheck
+    - govet
+    - staticcheck
+    - unused
+    - gosimple
+    - ineffassign
+    - typecheck
+    - gocritic
+    - gosec
+
+linters-settings:
+  errcheck:
+    check-type-assertions: true
+  gocritic:
+    enabled-tags:
+      - diagnostic
+      - performance
+  gosec:
+    excludes:
+      - G104  # unhandled errors on Close() — acceptable for CLI tool
+
+issues:
+  max-issues-per-linter: 20
+  max-same-issues: 5
+
+run:
+  timeout: 2m
